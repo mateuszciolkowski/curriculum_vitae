@@ -5,11 +5,20 @@
     <title>Mateusz Ciołkowski - CV</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script>
-      // Apply the theme before first paint: saved choice, else the system preference.
+      // Apply the theme before first paint: saved choice, else dark.
       (function () {
-        var saved = localStorage.getItem("theme");
-        var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
-        document.documentElement.classList.toggle("dark", dark);
+        var dark = localStorage.getItem("theme") !== "light";
+        var html = document.documentElement.classList;
+        html.toggle("dark", dark);
+        // Accessibility preferences, same classes as src/accessibility.ts.
+        try {
+          var a = JSON.parse(localStorage.getItem("a11y") || "{}");
+          html.toggle("a11y-text-1", a.textScale === 1);
+          html.toggle("a11y-text-2", a.textScale === 2);
+          html.toggle("a11y-contrast", !!a.contrast);
+          html.toggle("a11y-underline", !!a.underline);
+          html.toggle("a11y-spacing", !!a.spacing);
+        } catch (e) {}
       })();
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -29,8 +38,8 @@
       gtag('js', new Date());
       gtag('config', 'G-PE297Q24Z8');
     </script>
-    <script type="module" crossorigin src="/assets/index-CNzJ84JE.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-B6zTxEDW.css">
+    <script type="module" crossorigin src="/assets/index-Dc1dOL2F.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-D_VADxnG.css">
   </head>
   <body>
     <div id="root"></div>
