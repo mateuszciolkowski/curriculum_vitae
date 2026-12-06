@@ -39,13 +39,13 @@ export function Hero({ onProjectsClick, onHackathonsClick, onCvPreview }: HeroPr
         Ciołkowski<span className="text-accent">.</span>
       </h1>
       <p className="mt-5 text-lg text-body sm:text-xl">
-        {t(translations.jobTitle)} · Python, FastAPI, React
+        {t(translations.jobTitle)}
       </p>
 
       <p className="mt-8 max-w-2xl text-base leading-relaxed text-body sm:text-lg">
         {pl
-          ? "Projektuję i wdrażam skalowalne aplikacje webowe od architektury baz danych i asynchronicznego backendu (Python/FastAPI), po responsywne interfejsy użytkownika (React 19/TypeScript). Łączę precyzję inżynierską z dbałością o estetykę i doświadczenie użytkownika."
-          : "I design and build end-to-end scalable web applications, from database architectures and asynchronous backends (Python/FastAPI) to polished user interfaces (React 19/TypeScript). I pair rigorous engineering with thoughtful craft and user experience."}
+          ? "Projektuję i tworzę aplikacje webowe od podstaw — od modelu danych i logiki po stronie serwera, po interfejs, z którego wygodnie się korzysta. Łączę precyzję inżynierską z dbałością o estetykę i doświadczenie użytkownika."
+          : "I design and build web applications end to end — from the data model and server-side logic to an interface that is comfortable to use. I pair rigorous engineering with thoughtful craft and user experience."}
       </p>
 
       <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm">

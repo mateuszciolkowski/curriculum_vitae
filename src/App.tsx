@@ -7,6 +7,9 @@ import { ThemeProvider } from "./contexts/ThemeContext";
 
 type View = "cv" | "hackathons" | "projects";
 
+// Instant, so switching views never animates through the page (html has scroll-behavior: smooth).
+const jumpTo = (top: number) => window.scrollTo({ top, behavior: "instant" });
+
 export default function App() {
   const [view, setView] = useState<View>("cv");
   const [initialProjectId, setInitialProjectId] = useState<string | undefined>();
@@ -17,13 +20,13 @@ export default function App() {
     savedScrollY.current = window.scrollY;
     setInitialProjectId(id);
     setView("projects");
-    window.scrollTo(0, 0);
+    jumpTo(0);
   };
   const goToHackathons = (id?: string) => {
     savedScrollY.current = window.scrollY;
     setInitialHackathonId(id);
     setView("hackathons");
-    window.scrollTo(0, 0);
+    jumpTo(0);
   };
   const goBackToCv = () => setView("cv");
 
@@ -31,7 +34,7 @@ export default function App() {
     if (view === "cv" && savedScrollY.current > 0) {
       const y = savedScrollY.current;
       savedScrollY.current = 0;
-      requestAnimationFrame(() => requestAnimationFrame(() => window.scrollTo(0, y)));
+      requestAnimationFrame(() => requestAnimationFrame(() => jumpTo(y)));
     }
   }, [view]);
 

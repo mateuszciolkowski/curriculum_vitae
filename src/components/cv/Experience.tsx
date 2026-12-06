@@ -28,7 +28,7 @@ export function Experience({ highlighted }: { highlighted: boolean }): ReactElem
           {exp.technologies && exp.technologies.length > 0 && (
             <div className="mt-4 flex flex-wrap gap-x-4 gap-y-1.5">
               {exp.technologies.map((tech) => (
-                <Tag key={tech.name} tone="accent">
+                <Tag key={tech.name} tone="accent" icon={tech.icon}>
                   {tech.name}
                 </Tag>
               ))}
