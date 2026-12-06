@@ -6,7 +6,7 @@ const BASE =
   "inline-flex items-center justify-center gap-2 rounded font-medium whitespace-nowrap disabled:opacity-50";
 
 const VARIANTS: Record<Variant, string> = {
-  primary: "bg-accent text-on-accent hover:opacity-90",
+  primary: "bg-marker text-on-marker hover:opacity-90",
   ghost: "border border-line text-fg hover:border-accent hover:text-accent",
 };
 

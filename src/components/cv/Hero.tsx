@@ -36,9 +36,9 @@ export function Hero({ onProjectsClick, onHackathonsClick, onCvPreview }: HeroPr
       <h1 className="text-6xl font-bold leading-none tracking-[-0.02em] text-fg sm:text-7xl md:text-8xl">
         Mateusz
         <br />
-        Ciołkowski<span className="text-accent">.</span>
+        <mark className="mt-[0.06em] inline-block bg-marker px-[0.08em] pb-[0.04em] leading-[0.92] text-on-marker">Ciołkowski</mark>
       </h1>
-      <p className="mt-5 text-lg text-body sm:text-xl">
+      <p className="mt-6 text-lg text-body sm:text-xl">
         {t(translations.jobTitle)}
       </p>
 

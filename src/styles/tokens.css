@@ -1,5 +1,6 @@
 /*
  * Design tokens — "Dark signal" direction, amber accent.
+ * accent = amber as text/lines; marker = amber as a fill (name highlight, primary button).
  * Light and dark are mirrors: same tokens, same places; only lightness changes.
  * Components use the utilities below (bg-canvas, text-muted, border-line, …),
  * never raw colors or dark: variants. Change colors here only.
@@ -8,15 +9,17 @@
 
 :root {
   color-scheme: light;
-  --canvas: #f3f2ee;
-  --surface: #ebe9e3;
-  --fg: #16181b;
-  --body: #45474a;
-  --muted: #66686b;
-  --line: #d6d4cd;
-  --accent: #a84b06;
+  --canvas: #fbfaf7;
+  --surface: #f3f0e9;
+  --fg: #141414;
+  --body: #3f3f3f;
+  --muted: #686868;
+  --line: #e6e2d9;
+  --accent: #9a4a07;
   --on-accent: #ffffff;
-  --accent-soft: rgba(168, 75, 6, 0.08);
+  --accent-soft: #f1ede4;
+  --marker: #ffb547;
+  --on-marker: #141414;
 }
 
 :root.dark {
@@ -30,6 +33,8 @@
   --accent: #ff9f1c;
   --on-accent: #15171a;
   --accent-soft: rgba(255, 159, 28, 0.1);
+  --marker: #ff9f1c;
+  --on-marker: #15171a;
 }
 
 @theme inline {
@@ -42,6 +47,8 @@
   --color-accent: var(--accent);
   --color-on-accent: var(--on-accent);
   --color-accent-soft: var(--accent-soft);
+  --color-marker: var(--marker);
+  --color-on-marker: var(--on-marker);
 
   --font-sans: "Familjen Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
