@@ -37,7 +37,7 @@ export const TECH_CATEGORIES: readonly TechCategory[] = [
     key: "frontend",
     label: { pl: "Frontend & UI", en: "Frontend & UI" },
     items: [
-      { name: "React 19", className: "devicon-react-original" },
+      { name: "React", className: "devicon-react-original" },
       { name: "TypeScript", className: "devicon-typescript-plain" },
       { name: "Tailwind CSS", className: "devicon-tailwindcss-original" },
       { name: "HTML5", className: "devicon-html5-plain" },

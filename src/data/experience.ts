@@ -47,7 +47,7 @@ export const EXPERIENCE: Experience[] = [
     details: {
       pl: {
         bullets: [
-          "Tworzenie aplikacji webowych w React 19 i TypeScript (Tailwind CSS, TanStack Query, React Hook Form + Zod), z naciskiem na czytelny interfejs i walidację formularzy.",
+          "Tworzenie aplikacji webowych w React i TypeScript (Tailwind CSS, TanStack Query, React Hook Form + Zod), z naciskiem na czytelny interfejs i walidację formularzy.",
           "Projektowanie i rozwój asynchronicznych API w FastAPI z SQLAlchemy i PostgreSQL, w tym modelowanie bazy danych i migracje Alembic.",
           "Automatyzacja procesów biznesowych za pomocą zadań w tle: cykliczne przetwarzanie danych, generowanie powiadomień i ograniczanie pracy ręcznej.",
           "Integracje z zewnętrznymi systemami i rejestrami danych przez API oraz obsługa przechowywania plików w S3.",
@@ -57,7 +57,7 @@ export const EXPERIENCE: Experience[] = [
       },
       en: {
         bullets: [
-          "Building web applications in React 19 and TypeScript (Tailwind CSS, TanStack Query, React Hook Form + Zod), focusing on a clear interface and form validation.",
+          "Building web applications in React and TypeScript (Tailwind CSS, TanStack Query, React Hook Form + Zod), focusing on a clear interface and form validation.",
           "Designing and developing asynchronous FastAPI APIs with SQLAlchemy and PostgreSQL, including database modelling and Alembic migrations.",
           "Automating business processes with background jobs: scheduled data processing, notifications and reducing manual work.",
           "Integrating external systems and data registries via APIs, and handling S3 file storage.",
@@ -100,7 +100,7 @@ export const EXPERIENCE: Experience[] = [
           "Projektowanie i rozwój systemu TMS wraz z konfiguratorem cyfrowych dokumentów przewozowych, w tym generowanie dokumentów PDF na bazie szablonów Jinja2.",
           "Rozwój asynchronicznego API w FastAPI z bazą PostgreSQL, obejmującego logikę biznesową transportu.",
           "Wdrożenie aplikacji jako PWA działającej offline dzięki cache'owaniu danych po stronie klienta.",
-          "Budowa responsywnego, wielojęzycznego interfejsu w React 19 i TypeScript (Tailwind CSS, shadcn/ui) na podstawie makiet UI/UX.",
+          "Budowa responsywnego, wielojęzycznego interfejsu w React i TypeScript (Tailwind CSS, shadcn/ui) na podstawie makiet UI/UX.",
           "Konfiguracja pipeline'u CI/CD: automatyczne testy (pytest, Vitest), budowanie obrazów Docker i automatyczny deploy.",
         ],
       },
@@ -109,7 +109,7 @@ export const EXPERIENCE: Experience[] = [
           "Designing and developing a TMS system with a digital transport document configurator, including PDF generation using Jinja2 templates.",
           "Developing an asynchronous FastAPI API with a PostgreSQL database, covering transport business logic.",
           "Implementing the application as a PWA that works offline via client-side data caching.",
-          "Building a responsive, multilingual interface in React 19 and TypeScript (Tailwind CSS, shadcn/ui) based on UI/UX mockups.",
+          "Building a responsive, multilingual interface in React and TypeScript (Tailwind CSS, shadcn/ui) based on UI/UX mockups.",
           "Configuring the CI/CD pipeline: automated tests (pytest, Vitest), Docker image builds, and automatic deployment.",
         ],
       },
