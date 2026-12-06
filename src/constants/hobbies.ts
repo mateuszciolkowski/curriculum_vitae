@@ -1,6 +1,8 @@
+import { GiFishingPole, GiWeightLiftingUp } from "react-icons/gi";
+
 export const HOBBIES = [
   {
-    icon: "🎣",
+    icon: GiFishingPole,
     label: { pl: "Wędkarstwo", en: "Fishing" },
     description: {
       pl: "Wędkarstwo to mój sposób na reset — cierpliwość, cisza i natura. Najlepiej działa po intensywnym tygodniu przy komputerze.",
@@ -13,7 +15,7 @@ export const HOBBIES = [
     ],
   },
   {
-    icon: "🏋️",
+    icon: GiWeightLiftingUp,
     label: { pl: "Siłownia", en: "Gym" },
     description: {
       pl: "Regularny trening to dla mnie nie tylko forma fizyczna, ale też sposób na utrzymanie dyscypliny i jasności umysłu na co dzień.",

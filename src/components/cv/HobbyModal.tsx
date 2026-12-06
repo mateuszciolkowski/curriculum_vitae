@@ -67,14 +67,12 @@ export function HobbyModal({ hobby, onClose }: HobbyModalProps): ReactElement {
             </div>
           ) : (
             <div className="flex h-72 w-72 shrink-0 items-center justify-center rounded border border-line sm:h-80 sm:w-80 lg:h-96 lg:w-96">
-              <span className="text-7xl">{hobby.icon}</span>
+              <hobby.icon className="text-7xl text-muted" aria-hidden />
             </div>
           )}
           <div className="text-center lg:text-left">
             <h3 id="hobby-title" className="text-2xl font-semibold text-fg">
-              <span aria-hidden className="mr-2">
-                {hobby.icon}
-              </span>
+              <hobby.icon className="mr-2 inline align-[-0.1em] text-accent" aria-hidden />
               {t(hobby.label)}
             </h3>
             <p className="mt-3 max-w-md text-sm leading-relaxed text-body">{hobby.description[language]}</p>

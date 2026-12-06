@@ -17,7 +17,7 @@ export function Hobbies({ highlighted, onHobbyClick }: HobbiesProps): ReactEleme
       <div className="flex flex-wrap gap-3">
         {HOBBIES.map((hobby) => (
           <button key={hobby.label.en} type="button" onClick={() => onHobbyClick(hobby)} className={buttonClass("ghost", "md")}>
-            <span aria-hidden>{hobby.icon}</span>
+            <hobby.icon className="text-base" aria-hidden />
             {t(hobby.label)}
           </button>
         ))}
