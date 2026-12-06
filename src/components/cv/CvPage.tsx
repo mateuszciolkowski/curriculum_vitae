@@ -5,6 +5,7 @@ import type { Hobby } from "../../constants/hobbies";
 import type { Certificate } from "../../data/certificates";
 import { useSectionNav } from "../../hooks/useSectionNav";
 import { BackToTop } from "../layout/BackToTop";
+import { Container } from "../ui/Container";
 import { Footer } from "../layout/Footer";
 import { Navbar } from "../layout/Navbar";
 import { About } from "./About";
@@ -65,7 +66,7 @@ export function CvPage({ onHackathonsClick, onProjectsClick }: CvPageProps): Rea
     <div className="min-h-screen bg-canvas text-fg">
       <Navbar sections={sections} highlighted={highlighted} onNavigate={scrollToSection} />
 
-      <main className="mx-auto max-w-screen-lg px-6 sm:px-8 lg:px-12">
+      <Container as="main">
         <Hero
           onProjectsClick={() => onProjectsClick()}
           onHackathonsClick={() => onHackathonsClick()}
@@ -83,7 +84,7 @@ export function CvPage({ onHackathonsClick, onProjectsClick }: CvPageProps): Rea
         />
         <Hobbies highlighted={is("hobbies")} onHobbyClick={setHobby} />
         <Footer />
-      </main>
+      </Container>
 
       <CvPreviewModal open={cvPreviewOpen} onClose={() => setCvPreviewOpen(false)} />
       <CertificateModal cert={cert} onClose={() => setCert(null)} />

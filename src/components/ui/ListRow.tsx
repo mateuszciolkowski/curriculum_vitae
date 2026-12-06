@@ -27,7 +27,7 @@ export function ListRow({
 }: ListRowProps): ReactElement {
   const titleClass = "text-base font-bold leading-snug text-fg";
   return (
-    <div className="group relative flex gap-4 border-t border-line py-5 first:border-t-0 first:pt-0">
+    <div className="group relative flex gap-4 border-t border-line py-6 first:border-t-0 first:pt-0">
       <div className="min-w-0 flex-1">
         <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
           {onClick ? (

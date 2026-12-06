@@ -4,6 +4,7 @@ import { useLanguage } from "../../contexts/LanguageContext";
 import { translations } from "../../constants/translations";
 import { Navbar } from "../layout/Navbar";
 import { Button } from "../ui/Button";
+import { Container } from "../ui/Container";
 
 export type IndexItem = { id: string; name: string; badge?: string };
 
@@ -50,6 +51,7 @@ export function DetailPageLayout({
   return (
     <div className="min-h-screen bg-canvas text-fg">
       <Navbar
+        width="wide"
         leading={
           <Button size="sm" onClick={onBack}>
             <FaArrowLeft className="text-[10px]" />
@@ -58,7 +60,7 @@ export function DetailPageLayout({
         }
       />
 
-      <div className="mx-auto flex max-w-screen-xl flex-col gap-8 px-4 py-10 sm:px-6 lg:flex-row lg:gap-12 lg:px-8 lg:py-14">
+      <Container width="wide" className="flex flex-col gap-8 py-10 lg:flex-row lg:gap-16 lg:py-14">
         <aside className="w-full shrink-0 lg:sticky lg:top-20 lg:w-64 lg:self-start">
           <p className="mb-4 text-xs font-semibold uppercase tracking-[0.12em] text-muted">{indexLabel}</p>
           <ol className="border-b border-line">
@@ -99,7 +101,7 @@ export function DetailPageLayout({
           </header>
           {children}
         </main>
-      </div>
+      </Container>
     </div>
   );
 }

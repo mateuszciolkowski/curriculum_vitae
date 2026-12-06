@@ -1,4 +1,5 @@
 import type { ReactElement, ReactNode } from "react";
+import { Container, type ContainerWidth } from "../ui/Container";
 import { LanguageToggle } from "../ui/LanguageToggle";
 import { ThemeToggle } from "../ui/ThemeToggle";
 
@@ -8,12 +9,13 @@ type NavbarProps = {
   onNavigate?: (id: string) => void;
   /** replaces the section links (e.g. a "back" button on sub-pages) */
   leading?: ReactNode;
+  width?: ContainerWidth;
 };
 
-export function Navbar({ sections = [], highlighted = null, onNavigate, leading }: NavbarProps): ReactElement {
+export function Navbar({ sections = [], highlighted = null, onNavigate, leading, width = "page" }: NavbarProps): ReactElement {
   return (
     <nav className="sticky top-0 z-40 w-full border-b border-line bg-canvas">
-      <div className="mx-auto flex h-14 max-w-screen-lg items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
+      <Container width={width} className="flex h-14 items-center justify-between gap-3">
         <div className="no-scrollbar flex items-center gap-4 overflow-x-auto py-1 sm:gap-5">
           {leading ??
             sections.map(({ id, label }) => (
@@ -33,7 +35,7 @@ export function Navbar({ sections = [], highlighted = null, onNavigate, leading 
           <ThemeToggle />
           <LanguageToggle />
         </div>
-      </div>
+      </Container>
     </nav>
   );
 }

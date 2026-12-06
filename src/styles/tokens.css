@@ -17,7 +17,8 @@
   --line: #e6e2d9;
   --accent: #9a4a07;
   --on-accent: #ffffff;
-  --accent-soft: #f1ede4;
+  --accent-soft: rgba(154, 74, 7, 0.08);
+  --scrim: rgba(20, 20, 20, 0.45);
   --marker: #ffb547;
   --on-marker: #141414;
 }
@@ -33,6 +34,7 @@
   --accent: #ff9f1c;
   --on-accent: #15171a;
   --accent-soft: rgba(255, 159, 28, 0.1);
+  --scrim: rgba(0, 0, 0, 0.65);
   --marker: #ff9f1c;
   --on-marker: #15171a;
 }
@@ -48,6 +50,7 @@
   --color-on-accent: var(--on-accent);
   --color-accent-soft: var(--accent-soft);
   --color-marker: var(--marker);
+  --color-scrim: var(--scrim);
   --color-on-marker: var(--on-marker);
 
   --font-sans: "Familjen Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;

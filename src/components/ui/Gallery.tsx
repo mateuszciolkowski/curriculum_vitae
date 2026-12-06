@@ -34,45 +34,41 @@ export function Gallery({ images, emptyLabel, closeLabel }: GalleryProps): React
     setTouchStart(null);
   };
   const arrow =
-    "flex h-10 w-10 shrink-0 items-center justify-center rounded border border-line text-fg hover:border-accent hover:text-accent md:h-12 md:w-12";
+    "flex h-9 w-9 shrink-0 items-center justify-center rounded border border-line text-fg hover:border-accent hover:text-accent";
 
   return (
-    <div className="mx-auto flex w-full max-w-4xl flex-col items-center gap-4">
-      <div className="flex w-full items-center gap-2 md:gap-3">
-        {count > 1 && (
+    <div className="flex w-full flex-col gap-4">
+      <div
+        className="overflow-hidden rounded border border-line bg-surface"
+        onTouchStart={(e) => setTouchStart(e.targetTouches[0].clientX)}
+        onTouchEnd={onTouchEnd}
+      >
+        <button type="button" onClick={() => setFullscreen(true)} className="block w-full cursor-zoom-in">
+          <img src={images[slide]} alt="" className="mx-auto max-h-130 w-full select-none object-contain" />
+        </button>
+      </div>
+      {count > 1 && (
+        <div className="flex items-center gap-4">
           <button type="button" onClick={() => go(-1)} className={arrow} aria-label="Poprzednie zdjęcie">
             <FaChevronLeft className="text-xs" />
           </button>
-        )}
-        <div
-          className="relative flex-1 overflow-hidden rounded"
-          onTouchStart={(e) => setTouchStart(e.targetTouches[0].clientX)}
-          onTouchEnd={onTouchEnd}
-        >
-          <button type="button" onClick={() => setFullscreen(true)} className="block w-full cursor-zoom-in">
-            <img src={images[slide]} alt="" className="max-h-130 w-full select-none rounded object-contain" />
-          </button>
-          <span className="absolute right-3 top-3 rounded border border-line bg-canvas px-2 py-0.5 text-xs tabular-nums text-muted">
+          <div className="flex flex-1 items-center gap-2">
+            {images.map((_, i) => (
+              <button
+                key={i}
+                type="button"
+                onClick={() => setSlide(i)}
+                aria-label={`${i + 1} / ${count}`}
+                className={`h-1.5 transition-all ${i === slide ? "w-8 bg-accent" : "w-1.5 bg-line hover:bg-muted"}`}
+              />
+            ))}
+          </div>
+          <span className="text-xs font-medium tabular-nums text-muted">
             {slide + 1} / {count}
           </span>
-        </div>
-        {count > 1 && (
           <button type="button" onClick={() => go(1)} className={arrow} aria-label="Następne zdjęcie">
             <FaChevronRight className="text-xs" />
           </button>
-        )}
-      </div>
-      {count > 1 && (
-        <div className="flex justify-center gap-2">
-          {images.map((_, i) => (
-            <button
-              key={i}
-              type="button"
-              onClick={() => setSlide(i)}
-              aria-label={`${i + 1} / ${count}`}
-              className={`h-1.5 transition-all ${i === slide ? "w-8 bg-accent" : "w-1.5 bg-line hover:bg-muted"}`}
-            />
-          ))}
         </div>
       )}
 

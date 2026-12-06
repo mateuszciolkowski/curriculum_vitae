@@ -53,7 +53,7 @@ export function Modal({
 
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-canvas/85 p-2 sm:p-6"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-scrim p-2 sm:p-6"
       onClick={onClose}
     >
       <div
@@ -63,7 +63,7 @@ export function Modal({
         aria-labelledby={labelledBy}
         aria-label={label}
         tabIndex={-1}
-        className={`relative w-full ${SIZES[size]} rounded border border-line bg-surface outline-none ${panelClassName}`}
+        className={`relative w-full ${SIZES[size]} rounded border border-line bg-canvas outline-none ${panelClassName}`}
         onClick={(e) => e.stopPropagation()}
       >
         {closeLabel && (
@@ -71,7 +71,7 @@ export function Modal({
             type="button"
             onClick={onClose}
             aria-label={closeLabel}
-            className="absolute right-3 top-3 z-10 flex h-8 w-8 items-center justify-center rounded border border-line bg-surface text-muted hover:border-accent hover:text-accent"
+            className="absolute right-3 top-3 z-10 flex h-8 w-8 items-center justify-center rounded border border-line bg-canvas text-muted hover:border-accent hover:text-accent"
           >
             <FaXmark />
           </button>
