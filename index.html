@@ -5,10 +5,9 @@
     <title>Mateusz Ciołkowski - CV</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <script>
-      // Apply the theme before first paint: saved choice, else the system preference.
+      // Apply the theme before first paint: saved choice, else dark.
       (function () {
-        var saved = localStorage.getItem("theme");
-        var dark = saved ? saved === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var dark = localStorage.getItem("theme") !== "light";
         document.documentElement.classList.toggle("dark", dark);
       })();
     </script>
