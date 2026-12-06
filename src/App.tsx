@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { CvPage } from "./components/cv/CvPage";
-import { HackathonsPage } from "./components/HackathonsPage";
-import { ProjectsPage } from "./components/ProjectsPage";
+import { HackathonsPage } from "./components/pages/HackathonsPage";
+import { ProjectsPage } from "./components/pages/ProjectsPage";
 import { LanguageProvider } from "./contexts/LanguageContext";
 import { ThemeProvider } from "./contexts/ThemeContext";
 

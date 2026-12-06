@@ -80,11 +80,11 @@ export function PdfViewer({ url, errorLabel }: PdfViewerProps): ReactElement {
   }, [width, pages]);
 
   return (
-    <div className="flex-1 overflow-y-auto bg-stone-300/60 dark:bg-stone-900 p-2 sm:p-4">
+    <div className="flex-1 overflow-y-auto bg-canvas p-2 sm:p-4">
       <div ref={containerRef} className="mx-auto flex max-w-3xl flex-col gap-3">
-        {failed && <p className="p-6 text-center text-sm text-stone-600 dark:text-stone-300">{errorLabel}</p>}
+        {failed && <p className="p-6 text-center text-sm text-body">{errorLabel}</p>}
         {Array.from({ length: pages }, (_, i) => (
-          <canvas key={i} className="rounded-sm bg-white shadow-md" />
+          <canvas key={i} className="rounded-sm bg-white" />
         ))}
       </div>
     </div>
