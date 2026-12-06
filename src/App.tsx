@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { CvPage } from "./components/CvPage";
+import { CvPage } from "./components/cv/CvPage";
 import { HackathonsPage } from "./components/HackathonsPage";
 import { ProjectsPage } from "./components/ProjectsPage";
 import { LanguageProvider } from "./contexts/LanguageContext";

@@ -1,6 +1,8 @@
 export type Experience = {
   id: string;
   company: string;
+  /** the ongoing position — its date is highlighted */
+  current?: boolean;
   role: { pl: string; en: string };
   date: { pl: string; en: string };
   description: { pl: string; en: string };
@@ -15,6 +17,7 @@ export const EXPERIENCE: Experience[] = [
   {
     id: "hrk",
     company: "HRK S.A.",
+    current: true,
     role: {
       pl: "Software Developer",
       en: "Software Developer",
