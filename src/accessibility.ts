@@ -9,7 +9,6 @@ export type A11ySettings = {
   contrast: boolean;
   underline: boolean;
   spacing: boolean;
-  noMotion: boolean;
 };
 
 export const A11Y_STORAGE_KEY = "a11y";
@@ -19,7 +18,6 @@ export const DEFAULT_A11Y: A11ySettings = {
   contrast: false,
   underline: false,
   spacing: false,
-  noMotion: false,
 };
 
 export function loadA11y(): A11ySettings {
@@ -38,7 +36,6 @@ export function applyA11y(s: A11ySettings): void {
   html.toggle("a11y-contrast", s.contrast);
   html.toggle("a11y-underline", s.underline);
   html.toggle("a11y-spacing", s.spacing);
-  html.toggle("a11y-no-motion", s.noMotion);
 }
 
 export function saveA11y(s: A11ySettings): void {

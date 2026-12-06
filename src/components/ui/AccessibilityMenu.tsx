@@ -20,7 +20,6 @@ const COPY = {
     contrast: "Wysoki kontrast",
     underline: "Podkreślone linki",
     spacing: "Większe odstępy w tekście",
-    noMotion: "Bez animacji",
     reset: "Przywróć domyślne",
   },
   en: {
@@ -30,7 +29,6 @@ const COPY = {
     contrast: "High contrast",
     underline: "Underlined links",
     spacing: "Wider text spacing",
-    noMotion: "No animations",
     reset: "Reset to default",
   },
 } as const;
@@ -41,8 +39,8 @@ const SCALES: { value: TextScale; label: string; size: string }[] = [
   { value: 2, label: "130%", size: "text-base" },
 ];
 
-type ToggleKey = "contrast" | "underline" | "spacing" | "noMotion";
-const TOGGLES: ToggleKey[] = ["contrast", "underline", "spacing", "noMotion"];
+type ToggleKey = "contrast" | "underline" | "spacing";
+const TOGGLES: ToggleKey[] = ["contrast", "underline", "spacing"];
 
 function Switch({ label, checked, onChange }: { label: string; checked: boolean; onChange: (v: boolean) => void }) {
   return (

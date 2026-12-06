@@ -50,16 +50,3 @@ html.a11y-text-2 {
 .a11y-spacing :is(p, li) {
   line-height: 1.9 !important;
 }
-
-/* No motion regardless of the system setting. */
-html.a11y-no-motion {
-  scroll-behavior: auto;
-}
-.a11y-no-motion .reveal {
-  opacity: 1;
-  transform: none;
-}
-.a11y-no-motion * {
-  animation-duration: 0ms !important;
-  transition-duration: 0ms !important;
-}
