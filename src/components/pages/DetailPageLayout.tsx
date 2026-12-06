@@ -60,7 +60,7 @@ export function DetailPageLayout({
 
       <div className="mx-auto flex max-w-screen-xl flex-col gap-8 px-4 py-10 sm:px-6 lg:flex-row lg:gap-12 lg:px-8 lg:py-14">
         <aside className="w-full shrink-0 lg:sticky lg:top-20 lg:w-64 lg:self-start">
-          <p className="mb-4 text-xs font-medium uppercase tracking-[0.12em] text-muted">{indexLabel}</p>
+          <p className="mb-4 text-xs font-semibold uppercase tracking-[0.12em] text-muted">{indexLabel}</p>
           <ol className="border-b border-line">
             {items.map((item, idx) => {
               const active = item.id === activeId;
@@ -77,7 +77,7 @@ export function DetailPageLayout({
                     </span>
                     <span className="min-w-0">
                       <span
-                        className={`text-sm font-semibold leading-tight ${
+                        className={`text-sm font-bold leading-tight ${
                           active ? "text-fg" : "text-body group-hover:text-fg"
                         }`}
                       >
@@ -111,7 +111,7 @@ export function DetailSection({ id, label, children }: { id?: string; label: str
       id={id}
       className="reveal grid grid-cols-1 gap-4 border-b border-line py-10 last:border-b-0 sm:grid-cols-[9rem_1fr] sm:gap-8"
     >
-      <h2 className="text-xs font-medium uppercase tracking-[0.12em] text-muted sm:pt-1">{label}</h2>
+      <h2 className="text-xs font-semibold uppercase tracking-[0.12em] text-muted sm:pt-1">{label}</h2>
       <div className="min-w-0">{children}</div>
     </section>
   );

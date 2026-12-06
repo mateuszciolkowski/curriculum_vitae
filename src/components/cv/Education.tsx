@@ -31,8 +31,7 @@ export function Education({ highlighted, onCertificateClick }: EducationProps): 
 
   return (
     <Section id="education" label={t(translations.education)} highlighted={highlighted}>
-      <SubHeading>{pl ? "Edukacja" : "Education"}</SubHeading>
-      <div className="mt-4">
+      <div>
         {EDUCATION.map((edu) => (
           <ListRow
             key={edu.date}

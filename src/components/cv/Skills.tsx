@@ -19,7 +19,7 @@ export function Skills({ highlighted }: { highlighted: boolean }): ReactElement 
             key={group.key}
             className="grid grid-cols-1 gap-3 border-t border-line py-4 first:border-t-0 first:pt-0 sm:grid-cols-12 sm:gap-6"
           >
-            <dt className="text-xs font-medium uppercase tracking-[0.12em] text-muted sm:col-span-4 sm:pt-1">
+            <dt className="text-xs font-semibold uppercase tracking-[0.12em] text-muted sm:col-span-4 sm:pt-1">
               {group.label[language]}
             </dt>
             <dd className="flex flex-wrap gap-1.5 sm:col-span-8">

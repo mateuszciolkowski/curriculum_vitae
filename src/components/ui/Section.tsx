@@ -15,7 +15,7 @@ export function Section({ id, label, highlighted = false, children }: SectionPro
       className="reveal grid grid-cols-1 gap-4 border-t border-line py-14 scroll-mt-20 lg:grid-cols-12 lg:gap-12"
     >
       <h2
-        className={`text-xs font-medium uppercase tracking-[0.12em] transition-colors duration-300 lg:col-span-3 ${
+        className={`text-xs font-semibold uppercase tracking-[0.12em] transition-colors duration-300 lg:col-span-3 ${
           highlighted ? "text-accent" : "text-muted"
         }`}
       >
@@ -30,7 +30,7 @@ export function Section({ id, label, highlighted = false, children }: SectionPro
 export function SubHeading({ children, action }: { children: ReactNode; action?: ReactNode }): ReactElement {
   return (
     <div className="mb-2 flex items-baseline justify-between gap-4">
-      <h3 className="text-sm font-semibold text-fg">{children}</h3>
+      <h3 className="text-xs font-bold uppercase tracking-[0.12em] text-fg">{children}</h3>
       {action}
     </div>
   );

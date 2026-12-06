@@ -3,7 +3,7 @@ export type Variant = "primary" | "ghost";
 export type Size = "md" | "sm";
 
 const BASE =
-  "inline-flex items-center justify-center gap-2 rounded font-medium whitespace-nowrap disabled:opacity-50";
+  "inline-flex items-center justify-center gap-2 rounded font-semibold whitespace-nowrap disabled:opacity-50";
 
 const VARIANTS: Record<Variant, string> = {
   primary: "bg-marker text-on-marker hover:opacity-90",

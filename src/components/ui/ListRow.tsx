@@ -25,7 +25,7 @@ export function ListRow({
   trailing,
   children,
 }: ListRowProps): ReactElement {
-  const titleClass = "text-base font-semibold leading-snug text-fg";
+  const titleClass = "text-base font-bold leading-snug text-fg";
   return (
     <div className="group relative flex gap-4 border-t border-line py-5 first:border-t-0 first:pt-0">
       <div className="min-w-0 flex-1">
@@ -42,12 +42,12 @@ export function ListRow({
             <h3 className={titleClass}>{title}</h3>
           )}
           {meta && (
-            <span className={`shrink-0 text-xs tabular-nums ${metaAccent ? "text-accent" : "text-muted"}`}>
+            <span className={`shrink-0 text-xs font-medium tabular-nums ${metaAccent ? "text-accent" : "text-muted"}`}>
               {meta}
             </span>
           )}
         </div>
-        {subtitle && <p className="mt-1 text-sm text-muted">{subtitle}</p>}
+        {subtitle && <p className="mt-1 text-sm font-medium text-body">{subtitle}</p>}
         {children && <div className="mt-3">{children}</div>}
       </div>
       {trailing && <div className="relative z-10 flex shrink-0 items-start gap-2">{trailing}</div>}

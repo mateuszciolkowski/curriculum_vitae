@@ -19,7 +19,7 @@ function ContactLink({ href, icon, children, type }: { href: string; icon: React
       target={external ? "_blank" : undefined}
       rel={external ? "noopener noreferrer" : undefined}
       onClick={() => trackEvent("contact_link_click", { type })}
-      className="group inline-flex items-center gap-2 text-body transition-colors hover:text-accent"
+      className="group inline-flex items-center gap-2 font-medium text-fg transition-colors hover:text-accent"
     >
       <span className="text-muted transition-colors group-hover:text-accent">{icon}</span>
       <span className="border-b border-line pb-0.5 group-hover:border-accent">{children}</span>

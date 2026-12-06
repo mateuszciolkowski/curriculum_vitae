@@ -22,7 +22,7 @@ export function Navbar({ sections = [], highlighted = null, onNavigate, leading 
                 type="button"
                 onClick={() => onNavigate?.(id)}
                 className={`shrink-0 text-xs font-medium transition-colors ${
-                  highlighted === id ? "text-accent" : "text-muted hover:text-fg"
+                  highlighted === id ? "font-semibold text-accent" : "text-muted hover:text-fg"
                 }`}
               >
                 {label}
