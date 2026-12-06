@@ -33,6 +33,7 @@ export function ListRow({
           {onClick ? (
             <button
               type="button"
+              data-link
               onClick={onClick}
               className={`${titleClass} text-left transition-colors group-hover:text-accent after:absolute after:inset-0 focus-visible:outline-none focus-visible:after:outline-2 focus-visible:after:outline-accent`}
             >

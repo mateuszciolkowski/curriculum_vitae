@@ -1,0 +1,65 @@
+/* Accessibility preferences — classes set on <html> by src/accessibility.ts (and index.html). */
+
+/* Larger text: every size on the site is in rem, so icons, buttons and spacing scale too. */
+html.a11y-text-1 {
+  font-size: 115%;
+}
+html.a11y-text-2 {
+  font-size: 130%;
+}
+
+/* High contrast: token overrides only. */
+:root.a11y-contrast:not(.dark) {
+  --canvas: #ffffff;
+  --surface: #ffffff;
+  --fg: #000000;
+  --body: #000000;
+  --muted: #262626;
+  --line: #000000;
+  --accent: #6b2e00;
+  --marker: #ffb547;
+  --on-marker: #000000;
+  --accent-soft: rgba(0, 0, 0, 0.06);
+}
+:root.dark.a11y-contrast {
+  --canvas: #000000;
+  --surface: #000000;
+  --fg: #ffffff;
+  --body: #ffffff;
+  --muted: #d4d4d4;
+  --line: #ffffff;
+  --accent: #ffc36b;
+  --marker: #ffc36b;
+  --on-marker: #000000;
+  --accent-soft: rgba(255, 255, 255, 0.12);
+}
+
+/* Always-underlined links and clickable titles. */
+.a11y-underline a,
+.a11y-underline [data-link] {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+}
+
+/* Reading spacing (WCAG 1.4.12 values). */
+.a11y-spacing :is(p, li, dd, dt, a, button, span, h1, h2, h3) {
+  letter-spacing: 0.04em !important;
+  word-spacing: 0.16em !important;
+}
+.a11y-spacing :is(p, li) {
+  line-height: 1.9 !important;
+}
+
+/* No motion regardless of the system setting. */
+html.a11y-no-motion {
+  scroll-behavior: auto;
+}
+.a11y-no-motion .reveal {
+  opacity: 1;
+  transform: none;
+}
+.a11y-no-motion * {
+  animation-duration: 0ms !important;
+  transition-duration: 0ms !important;
+}

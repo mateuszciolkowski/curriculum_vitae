@@ -10,7 +10,7 @@ type TeaserItem = { id: string; name: string; role: string; description: string;
 
 function SeeAll({ onClick, children }: { onClick: () => void; children: string }) {
   return (
-    <button type="button" onClick={onClick} className="text-xs font-semibold text-accent hover:underline">
+    <button type="button" data-link onClick={onClick} className="text-xs font-semibold text-accent hover:underline">
       {children} →
     </button>
   );

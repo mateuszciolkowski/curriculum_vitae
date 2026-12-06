@@ -1,4 +1,5 @@
 import type { ReactElement, ReactNode } from "react";
+import { AccessibilityMenu } from "../ui/AccessibilityMenu";
 import { Container, type ContainerWidth } from "../ui/Container";
 import { LanguageToggle } from "../ui/LanguageToggle";
 import { ThemeToggle } from "../ui/ThemeToggle";
@@ -32,6 +33,7 @@ export function Navbar({ sections = [], highlighted = null, onNavigate, leading,
             ))}
         </div>
         <div className="flex shrink-0 items-center gap-2">
+          <AccessibilityMenu />
           <ThemeToggle />
           <LanguageToggle />
         </div>
