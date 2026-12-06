@@ -38,7 +38,7 @@ export const translations = {
   eduSchoolField: { pl: "Technik Informatyk", en: "IT Technician" },
 
   // Job Title
-  jobTitle: { pl: "Full-Stack Developer", en: "Full-Stack Developer" },
+  jobTitle: { pl: "Software Developer", en: "Software Developer" },
 
   // Contact
   email: { pl: "Email", en: "Email" },

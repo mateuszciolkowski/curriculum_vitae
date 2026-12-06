@@ -794,7 +794,7 @@ export function CvPage({ onHackathonsClick, onProjectsClick }: CvPageProps): Rea
         {/* Footer */}
         <footer className="border-t border-stone-300/80 dark:border-stone-800/80 py-12 text-center">
           <p className="text-xs text-stone-500 dark:text-stone-400">
-            © {new Date().getFullYear()} Mateusz Ciołkowski — Full-Stack Developer
+            © {new Date().getFullYear()} Mateusz Ciołkowski — Software Developer
           </p>
         </footer>
       </main>
