@@ -1,0 +1,47 @@
+/*
+ * Design tokens — "Dark signal" direction, amber accent.
+ * Light and dark are mirrors: same tokens, same places; only lightness changes.
+ * Components use the utilities below (bg-canvas, text-muted, border-line, …),
+ * never raw colors or dark: variants. Change colors here only.
+ * Contrast is checked by scripts/check-design.mjs.
+ */
+
+:root {
+  color-scheme: light;
+  --canvas: #f3f2ee;
+  --surface: #ebe9e3;
+  --fg: #16181b;
+  --body: #45474a;
+  --muted: #66686b;
+  --line: #d6d4cd;
+  --accent: #a84b06;
+  --on-accent: #ffffff;
+  --accent-soft: rgba(168, 75, 6, 0.08);
+}
+
+:root.dark {
+  color-scheme: dark;
+  --canvas: #15171a;
+  --surface: #1b1e22;
+  --fg: #e7e5df;
+  --body: #a9abad;
+  --muted: #8b8d90;
+  --line: #2c2f34;
+  --accent: #ff9f1c;
+  --on-accent: #15171a;
+  --accent-soft: rgba(255, 159, 28, 0.1);
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-fg: var(--fg);
+  --color-body: var(--body);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+  --color-accent-soft: var(--accent-soft);
+
+  --font-sans: "Familjen Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
