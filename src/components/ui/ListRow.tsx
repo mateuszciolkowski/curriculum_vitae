@@ -15,7 +15,7 @@ type ListRowProps = {
   children?: ReactNode;
 };
 
-/** A list item separated by a hairline — used instead of cards everywhere. */
+/** A list item separated by a hairline, used instead of cards everywhere. */
 export function ListRow({
   title,
   meta,

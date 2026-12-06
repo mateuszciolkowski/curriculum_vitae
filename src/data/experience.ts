@@ -1,7 +1,7 @@
 export type Experience = {
   id: string;
   company: string;
-  /** the ongoing position — its date is highlighted */
+  /** the ongoing position; its date is highlighted */
   current?: boolean;
   role: { pl: string; en: string };
   date: { pl: string; en: string };

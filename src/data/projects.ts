@@ -98,13 +98,13 @@ const hrkFeatures = {
 };
 
 const holicatchDescription = {
-  pl: "Holicatch to aplikacja webowa tworzona w ramach pracy inżynierskiej, która automatyzuje wyszukiwanie ofert wakacyjnych i Last Minute. System agreguje oferty z różnych źródeł, porównuje je z alertami użytkownika i pokazuje dopasowanie w czytelnej skali X/6. Główną ideą projektu jest model „set & forget” — użytkownik raz definiuje preferencje, a aplikacja monitoruje rynek w tle i wysyła powiadomienie, gdy pojawi się trafna oferta.",
+  pl: "Holicatch to aplikacja webowa tworzona w ramach pracy inżynierskiej, która automatyzuje wyszukiwanie ofert wakacyjnych i Last Minute. System agreguje oferty z różnych źródeł, porównuje je z alertami użytkownika i pokazuje dopasowanie w czytelnej skali X/6. Główną ideą projektu jest model „set & forget”: użytkownik raz definiuje preferencje, a aplikacja monitoruje rynek w tle i wysyła powiadomienie, gdy pojawi się trafna oferta.",
   en: "Holicatch is a web application developed as part of my engineering thesis, focused on automating holiday and Last Minute offer discovery. The system aggregates travel deals from multiple sources, compares them with user alerts, and presents the match score in a clear X/6 format. The core idea is a set-and-forget model: the user defines preferences once, while the application monitors the market in the background and sends a notification when a relevant offer appears.",
 };
 
 const holicatchTechDescription = {
-  pl: "Architektura opiera się na kilku modułach: ETL/scheduler pobiera oferty cyklicznie, backend FastAPI normalizuje dane i liczy dopasowania alertów, PostgreSQL przechowuje oferty oraz historię cen, a Redis Streams obsługuje zdarzenia dla serwisu powiadomień e-mail. Frontend w React + TypeScript jest responsywny i wspiera discovery-first onboarding — użytkownik może najpierw przeglądać oferty, a dopiero później założyć konto i tworzyć alerty.",
-  en: "The architecture is split into several modules: an ETL/scheduler periodically collects offers, the FastAPI backend normalizes data and calculates alert matches, PostgreSQL stores offers and price history, and Redis Streams handles events for the email notification service. The React + TypeScript frontend is responsive and supports discovery-first onboarding — users can browse offers first, then create an account and configure alerts later.",
+  pl: "Architektura opiera się na kilku modułach: ETL/scheduler pobiera oferty cyklicznie, backend FastAPI normalizuje dane i liczy dopasowania alertów, PostgreSQL przechowuje oferty oraz historię cen, a Redis Streams obsługuje zdarzenia dla serwisu powiadomień e-mail. Frontend w React + TypeScript jest responsywny i wspiera discovery-first onboarding: użytkownik może najpierw przeglądać oferty, a dopiero później założyć konto i tworzyć alerty.",
+  en: "The architecture is split into several modules: an ETL/scheduler periodically collects offers, the FastAPI backend normalizes data and calculates alert matches, PostgreSQL stores offers and price history, and Redis Streams handles events for the email notification service. The React + TypeScript frontend is responsive and supports discovery-first onboarding: users can browse offers first, then create an account and configure alerts later.",
 };
 
 const holicatchFeatures = {
@@ -135,8 +135,8 @@ export const PROJECTS: Project[] = [
       en: "Full-Stack Developer",
     },
     description: {
-      pl: "GymGate to aplikacja do śledzenia treningów siłowych. Umożliwia szybkie rozpoczęcie sesji, logowanie ćwiczeń z seriami i ciężarami oraz automatyczną aktualizację statystyk po każdym ukończonym treningu. Możesz korzystać z gotowych planów treningowych, kopiować plany innych użytkowników lub tworzyć własne — aplikacja prowadzi przez trening krok po kroku i sugeruje ciężary na podstawie historii. Interfejs reaguje natychmiast — aplikacja działa płynnie również offline.",
-      en: "GymGate is a strength training tracker. It enables quick session start, logging exercises with sets and weights, and automatic statistics updates after each completed workout. You can use built-in workout plans, copy plans from other users, or create your own — the app guides you through each session step by step and suggests weights based on your history. The interface responds instantly — the app works smoothly offline as well.",
+      pl: "GymGate to aplikacja do śledzenia treningów siłowych. Umożliwia szybkie rozpoczęcie sesji, logowanie ćwiczeń z seriami i ciężarami oraz automatyczną aktualizację statystyk po każdym ukończonym treningu. Możesz korzystać z gotowych planów treningowych, kopiować plany innych użytkowników lub tworzyć własne, a aplikacja prowadzi przez trening krok po kroku i sugeruje ciężary na podstawie historii. Interfejs reaguje natychmiast, a aplikacja działa płynnie również offline.",
+      en: "GymGate is a strength training tracker. It enables quick session start, logging exercises with sets and weights, and automatic statistics updates after each completed workout. You can use built-in workout plans, copy plans from other users, or create your own, and the app guides you through each session step by step and suggests weights based on your history. The interface responds instantly and the app works smoothly offline as well.",
     },
     techDescription: {
       pl: "Backend to REST API oparte na Node.js + Express + TypeScript z Prisma ORM i PostgreSQL. Frontend zbudowano w React 19 + TypeScript + Tailwind CSS. Kluczowy wybór projektowy to architektura offline-first: UI i lokalny IndexedDB aktualizowane są natychmiast (optimistic update), a wywołanie API trafia do serwera w tle. Gdy połączenie jest niedostępne, operacje trafiają do kolejki i są odtwarzane przez syncManager po jego przywróceniu. Statystyki są przebudowywane w całości z ukończonych sesji po każdej zmianie. JWT w httpOnly cookie zapewnia ochronę przed XSS.",
@@ -151,7 +151,7 @@ export const PROJECTS: Project[] = [
         "Statystyki per ćwiczenie: maksymalny ciężar, ostatnie wykonanie, liczba sesji",
         "Notatki do ćwiczeń z automatycznym przeniesieniem do kolejnej sesji",
         "Biblioteka ćwiczeń z kategoriami mięśniowymi i obsługą własnych pozycji",
-        "Tryb offline — zmiany zapisywane lokalnie i synchronizowane w tle",
+        "Tryb offline: zmiany zapisywane lokalnie i synchronizowane w tle",
       ],
       en: [
         "Quick session start and close on completion",
@@ -161,7 +161,7 @@ export const PROJECTS: Project[] = [
         "Per-exercise stats: max weight, last performance, total sessions",
         "Exercise notes with automatic carry-over to the next session",
         "Exercise library organized by muscle group with custom exercise support",
-        "Offline mode — changes saved locally and synced in the background",
+        "Offline mode: changes saved locally and synced in the background",
       ],
     },
     images: [gymgate83, gymgate79, gymgate80, gymgate81, gymgate82],

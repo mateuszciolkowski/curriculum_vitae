@@ -7,7 +7,7 @@ export function Footer(): ReactElement {
   return (
     <footer className="border-t border-line py-12">
       <p className="text-xs text-muted">
-        © {new Date().getFullYear()} Mateusz Ciołkowski — {t(translations.jobTitle)}
+        © {new Date().getFullYear()} Mateusz Ciołkowski · {t(translations.jobTitle)}
       </p>
     </footer>
   );

@@ -1,5 +1,5 @@
 /*
- * Design tokens — "Dark signal" direction, amber accent.
+ * Design tokens: "Dark signal" direction, amber accent.
  * accent = amber as text/lines; marker = amber as a fill (name highlight, primary button).
  * Light and dark are mirrors: same tokens, same places; only lightness changes.
  * Components use the utilities below (bg-canvas, text-muted, border-line, …),

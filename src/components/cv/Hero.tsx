@@ -38,14 +38,14 @@ export function Hero({ onProjectsClick, onHackathonsClick, onCvPreview }: HeroPr
         <br />
         <mark className="mt-[0.06em] inline-block bg-marker px-[0.08em] pb-[0.04em] leading-[0.92] text-on-marker">Ciołkowski</mark>
       </h1>
-      <p className="mt-6 text-lg text-body sm:text-xl">
+      <p className="mt-6 text-lg font-semibold text-fg sm:text-xl">
         {t(translations.jobTitle)}
       </p>
 
       <p className="mt-8 max-w-2xl text-base leading-relaxed text-body sm:text-lg">
         {pl
-          ? "Projektuję i tworzę aplikacje webowe od podstaw — od modelu danych i logiki po stronie serwera, po interfejs, z którego wygodnie się korzysta. Łączę precyzję inżynierską z dbałością o estetykę i doświadczenie użytkownika."
-          : "I design and build web applications end to end — from the data model and server-side logic to an interface that is comfortable to use. I pair rigorous engineering with thoughtful craft and user experience."}
+          ? "Projektuję i tworzę aplikacje webowe od podstaw: od modelu danych i logiki po stronie serwera, po interfejs, z którego wygodnie się korzysta. Łączę precyzję inżynierską z dbałością o estetykę i doświadczenie użytkownika."
+          : "I design and build web applications end to end: from the data model and server-side logic to an interface that is comfortable to use. I pair rigorous engineering with thoughtful craft and user experience."}
       </p>
 
       <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm">

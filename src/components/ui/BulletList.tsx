@@ -1,6 +1,6 @@
 import type { ReactElement } from "react";
 
-/** Plain list with a muted dash — no accent dots. */
+/** Plain list with a muted dash, no accent dots. */
 export function BulletList({ items }: { items: readonly string[] }): ReactElement {
   return (
     <ul className="space-y-2">
